@@ -1,0 +1,5 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1438; }
+canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#mute { position: fixed; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom));
+  background: rgba(30, 10, 45, .45); color: #ffe6cf; border: 1px solid rgba(255, 230, 207, .35);
+  border-radius: 20px; padding: 7px 14px; font: 13px system-ui, sans-serif; }
